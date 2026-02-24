@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Contact</title>
+    </head>
+    <body>
+        <form>
+            <div>
+                <label for="name">Name </label>
+                <input type="text" name="name" required>
+            </div>
+            <br>
+            <div>
+                <label for="email">Email </label>
+                <input type="email" name="email" required>
+            </div>
+            <br>
+            <div>
+                <label for="age">Age</label>
+                <input type="number" min="0" max="120">
+            </div>
+            <br>
+            <div>
+                <label for="message">Message</label>
+                <textarea name="message" name="message" required></textarea>
+            </div>
+            <br>
+            <div>
+                <label for="topic">Topic choice</label>
+                <select name="topic">
+                    <option value="topic">General</option>
+                    <option value="topic">Support</option>
+                    <option value="topic">Feedback</option>
+                    <option value="topic">Other</option>
+                </select>
+            </div>
+            <br>
+            <div>
+                <p>
+                    Please select your preferred contact method 
+                </p>
+                <label for="email">Email </label>
+                <input type="radio" name="conatct" value="email"><br>          
+                <label for="phone">Phone </label>
+                <input type="radio" name="conatct" value="phone">   
+            </div>
+            <br>
+            <div>
+                <button style="font-size: large;">
+                    Submit
+                </button>
+            </div>
+        </form>
+        
+    </body>
+</html>
